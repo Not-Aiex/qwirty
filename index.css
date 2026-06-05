@@ -1,0 +1,27 @@
+header {
+  background-color: #4444bb;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+}
+
+.header-text {
+  color: white;
+  align-items: center;
+}
+
+.left {
+  margin-right: 2ch;
+  margin-left: 1ch;
+}
+
+.right {
+  margin-left: 147ch;
+  margin-right: 2ch;
+}
+
+.last {
+  margin-left: 2ch;
+}
