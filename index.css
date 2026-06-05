@@ -9,6 +9,7 @@ nav {
 
 .header-text {
   color: white;
+  font-size: 20px;
   align-items: center;
 }
 
@@ -18,7 +19,7 @@ nav {
 }
 
 .right {
-  margin-left: 147ch;
+  margin-left: 100ch;
   margin-right: 2ch;
 }
 
